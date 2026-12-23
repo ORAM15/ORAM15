@@ -22,6 +22,12 @@ The recorded tests cover game logic including pipeline failures, progression and
 
 [Explore the game →](https://github.com/ORAM15/OD_DevOps) · [Validation record](https://github.com/ORAM15/OD_DevOps/blob/main/docs/project-state/VALIDATION_RECORD.md)　 `React` `TypeScript` `Three.js`
 
+## GitHub activity
+
+[![Public contributions, active days, current and best streaks over 90 days, plus language usage by source size](assets/activity.svg)](https://github.com/ORAM15/ORAM15/actions/workflows/activity.yml)
+
+<sub>Updated daily via GitHub Actions · Each column represents one day. Language bars show share of code by size.</sub>
+
 ---
 
 **Open to early-career roles** in AI product development, product management and workflow automation. [Connect on LinkedIn →](https://www.linkedin.com/in/oram-rajput-204599284/)
