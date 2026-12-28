@@ -2,7 +2,7 @@
 
 I use AI to prototype products, then check what happens when someone tries to finish a task. Right now I’m exploring how to tell when an AI workflow has actually succeeded.
 
-[LinkedIn](https://www.linkedin.com/in/oram-rajput-204599284/) · [Spexlens](https://github.com/ORAM15/EyeKart) · [Clashing DevTools 3D](https://github.com/ORAM15/OD_DevOps)
+[Portfolio](https://oram-rajput-portfolio.blithewaterlily16.chatgpt.site) · [LinkedIn](https://www.linkedin.com/in/oram-rajput-204599284/) · [Spexlens](https://github.com/ORAM15/EyeKart) · [Clashing DevTools 3D](https://github.com/ORAM15/OD_DevOps)
 
 ## Selected projects
 
